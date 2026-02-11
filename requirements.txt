@@ -4,3 +4,7 @@ librosa
 hydra-core
 scikit-learn
 matplotlib
+scipy
+xgboost
+scikit-learn
+torch
